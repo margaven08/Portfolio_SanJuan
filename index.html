@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raven Margareth San Juan - Portfolio</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Lucida Sans', Geneva, Verdana, sans-serif;
+    }
+
+    body {
+        background-color: #FFF2C6;
+        color: #333;
+    }
+
+    /* NAVBAR */
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 50px;
+        background-color: white;
+        position: sticky;
+        top: 0;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        z-index: 10;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 25px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    nav ul li:hover {
+        color: #8CA9FF;
+    }
+
+    /* HERO SECTION */
+    .hero {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 80px 50px;
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+
+    .hero-img {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+    }
+
+    .hero-img img {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        border: 4px solid #8CA9FF;
+        object-fit: cover;
+    }
+
+    .hero-text {
+        flex: 2;
+        min-width: 250px;
+    }
+
+    .hero-text h2 {
+        font-size: 45px;
+        color: #8CA9FF;
+    }
+
+    .hero-text p {
+        margin-top: 10px;
+        font-size: 20px;
+        color: #6D84D8;
+    }
+
+    /* ABOUT */
+    .about {
+        padding: 60px 50px;
+        text-align: center;
+    }
+
+    .about h2 {
+        font-size: 32px;
+        color: #8CA9FF;
+    }
+
+    .about p {
+        margin-top: 10px;
+        font-size: 18px;
+    }
+
+    /* SKILLS SECTION */
+    .skills {
+        text-align: center;
+        padding: 80px 40px;
+    }
+
+    .skills h1 {
+        color: #8CA9FF;
+        margin-bottom: 30px;
+    }
+
+    .grid-skills {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 30px;
+        margin-top: 40px;
+    }
+
+    .card {
+        background-color: #FFF8DE;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    .card img {
+        width: 90px;
+        margin-top: 10px;
+    }
+
+    /* PROJECTS */
+    .project {
+        padding: 70px 50px;
+        text-align: center;
+    }
+
+    .project h2 {
+        color: #8CA9FF;
+        margin-bottom: 40px;
+    }
+
+    .project-file {
+        background-color: #FFF8DE;
+        height: 150px;
+        border-radius: 12px;
+        box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+        margin-bottom: 25px;
+    }
+
+    /* CONTACT */
+    .contact {
+        padding: 60px 50px;
+        text-align: center;
+    }
+
+    .contact h2 {
+        color: #8CA9FF;
+        margin-bottom: 15px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        background-color: white;
+        margin-top: 50px;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 900px) {
+        .hero {
+            flex-direction: column;
+            text-align: center;
+        }
+        .hero-text h2 {
+            font-size: 35px;
+        }
+        nav ul {
+            gap: 15px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        nav {
+            padding: 15px 20px;
+        }
+        .grid-skills {
+            grid-template-columns: 1fr;
+        }
+        .hero {
+            padding: 40px 20px;
+        }
+        .about, .skills, .contact, .project {
+            padding: 40px 20px;
+        }
+    }
+
+</style>
+</head>
+
+<body>
+
+    <nav>
+        <h1 class="logo">RMSJ</h1>
+        <ul>
+            <li>Home </li>
+            <li>About</li>
+            <li>Skills</li>
+            <li>Project</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-img">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdTT0dok_f1YY7pmOjgpi7l45CVcAvkl9LFQ&s" alt="Profile Photo">
+        </div>
+
+        <div class="hero-text">
+            <h2>Raven Margareth San Juan</h2>
+            <p>Data Analyst</p>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>I am a fresh graduate with a BS in Computer Science, passionate about data analysis, visualization, and turning insights into meaningful decisions.</p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills">
+        <h1>My Skills</h1>
+
+        <div class="grid-skills">
+            <div class="card">
+                <p>Power BI</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/New_Power_BI_Logo.svg/630px-New_Power_BI_Logo.svg.png">
+            </div>
+            <div class="card">
+                <p>Looker Studio</p>
+                <img src="https://images.seeklogo.com/logo-png/39/1/google-looker-logo-png_seeklogo-394597.png">
+            </div>
+            <div class="card">
+                <p>Excel</p>
+                <img src="https://www.citypng.com/public/uploads/preview/hd-microsoft-excel-logo-transparent-png-701751694777434h7pkvogbjk.png">
+            </div>
+            <div class="card">
+                <p>Tableau</p>
+                <img src="https://images.seeklogo.com/logo-png/38/1/tableau-software-logo-png_seeklogo-386611.png">
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="project" class="project">
+        <h2>My Projects</h2>
+        <div class="project-file"></div>
+        <div class="project-file"></div>
+        <div class="project-file"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <p>Email: <strong>saltorreraven@gmail.com</strong></p>
+        <p>Phone: <strong>0912 345 6789</strong></p>
+    </section>
+
+    <footer>
+        <p>© 2025 All rights reserved</p>
+    </footer>
+
+</body>
+</html>
